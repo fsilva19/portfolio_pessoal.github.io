@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "titulo": "Análise de Redes de Ingredientes",
+    "descricao": "Grafo interativo mapeando a relação de ingredientes em receitas brasileiras usando NetworkX e Python.",
+    "tags": ["Python", "NetworkX", "Data Science"],
+    "github": "https://github.com/seu-usuario/projeto-redes"
+  },
+  {
+    "id": 2,
+    "titulo": "Extrator de Entidades Jurídicas",
+    "descricao": "Processador de PDFs de processos judiciais para identificação de organizações e pessoas usando spaCy.",
+    "tags": ["Python", "NLP", "spaCy"],
+    "github": "https://github.com/seu-usuario/projeto-nlp"
+  },
+  {
+    "id": 3,
+    "titulo": "Trilha de Auditoria Imutável",
+    "descricao": "Sistema distribuído simulando uma blockchain para auditoria de logs usando P2P e Proof-of-Authority.",
+    "tags": ["Sistemas Distribuídos", "P2P", "Blockchain"],
+    "github": "https://github.com/seu-usuario/auditoria-logs"
+  }
+]
