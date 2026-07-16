@@ -1,16 +1,30 @@
 import React from 'react';
 import projetos from './projetos.json';
+import { HeaderNavigationBase } from './components/application/app-navigation/header-navigation.tsx'; 
+
+/*PARA RODAR NO TERMINAL: npm run dev*/
+
+const simpleItems = [
+    { label: "Sobre mim", href: "/" },
+    { label: "Profissional", href: "/dashboard" },
+    { label: "Projects", href: "/projects" },
+    { label: "Tasks", href: "/tasks" },
+    { label: "Reporting", href: "/reporting" },
+    { label: "Users", href: "/users" },
+];
 
 function App() {
   return (
-    <div style={{ padding: '40px', fontFamily: 'sans-serif', backgroundColor: '#f9f9f9', minHeight: '100vh', color: '#333' }}>
-      
+    <div style={{ padding: '2px', fontFamily: 'sans-serif', backgroundColor: '#f9f9f9', minHeight: '100vh', color: '#333' }}>
+      <HeaderNavigationBase activeUrl="/" items={simpleItems} />
+
       {/* Cabeçalho Profissional */}
       <header style={{ marginBottom: '40px', borderBottom: '2px solid #eee', paddingBottom: '20px' }}>
         <h1 style={{ fontSize: '2.5rem', margin: '0 0 10px 0', color: '#111' }}>Felipe</h1>
         <p style={{ fontSize: '1.2rem', margin: 0, color: '#666' }}>
           Desenvolvedor de Software | Foco em Sistemas Distribuídos & Análise de Dados
         </p>
+        
       </header>
 
       {/* Seção de Projetos */}
