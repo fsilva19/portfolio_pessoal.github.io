@@ -1,10 +1,11 @@
+"use client";
+
 import { type FC, type ReactNode } from "react";
 import { Bell01, LifeBuoy01, SearchLg, Settings01 } from "@untitledui/icons";
 import { TabList, Tabs } from "@/components/application/tabs/tabs";
 import { BadgeWithDot } from "@/components/base/badges/badges";
 import { DropdownAccountButton } from "@/components/base/dropdown/dropdown-account-button";
 import { Input } from "@/components/base/input/input";
-import { UntitledLogo } from "@/components/foundations/logo/untitledui-logo";
 import { cx } from "@/utils/cx";
 import { MobileNavigationHeader } from "./base-components/mobile-header";
 import { NavAccountCard } from "./base-components/nav-account-card";
@@ -69,25 +70,7 @@ interface HeaderNavigationBaseProps {
 const DefaultActions = ({ activeUrl }: { activeUrl?: string }) => {
     return (
         <>
-            <div className="flex gap-0.5">
-                <NavButton current={activeUrl === "/search"} icon={SearchLg} label="Search" href="/search" tooltipPlacement="bottom" />
-                <NavButton current={activeUrl === "/settings-01"} icon={Settings01} label="Settings" href="/settings-01" tooltipPlacement="bottom" />
-                <div className="relative">
-                    <NavButton
-                        current={activeUrl === "/notifications-01"}
-                        icon={Bell01}
-                        label="Notifications"
-                        href="/notifications-01"
-                        tooltipPlacement="bottom"
-                    />
-
-                    <div className="absolute -top-0.25 -right-0.25 flex size-3.5 items-center justify-center rounded-full bg-fg-error-primary text-[10px] font-bold text-white">
-                        2
-                    </div>
-                </div>
-            </div>
-
-            <DropdownAccountButton />
+            
         </>
     );
 };
@@ -124,8 +107,6 @@ export const HeaderNavigationBase = ({
             <MobileNavigationHeader>
                 <aside className="flex h-full max-w-full flex-col justify-between overflow-auto bg-primary pt-4">
                     <div className="flex flex-col gap-5 px-4">
-                        <UntitledLogo className="h-6" />
-
                         <Input size="md" aria-label="Search" placeholder="Search" icon={SearchLg} />
                     </div>
 
@@ -163,16 +144,10 @@ export const HeaderNavigationBase = ({
                     className={cx("flex h-16 w-full items-center justify-center bg-primary", (!hideBorder || showSecondaryNav) && "border-b border-secondary")}
                 >
                     <div className={cx("flex w-full max-w-container items-center pr-3 pl-4 md:px-8", centered && "gap-8")}>
-                        <div className={cx("flex items-center", centered ? "flex-1" : "mr-4")}>
-                            <a
-                                aria-label="Go to homepage"
-                                href="/"
-                                className="rounded-xs outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
-                            >
-                                <UntitledLogo className="h-6" />
-                            </a>
-                        </div>
-
+                        {/* 
+                            O bloco contendo a tag <a> com o logo antigo (<UntitledLogo />) 
+                            foi totalmente removido deste ponto para manter o menu alinhado.
+                        */}
                         <nav>
                             <ul className="flex items-center gap-0.5">
                                 {items.map((item) => (
