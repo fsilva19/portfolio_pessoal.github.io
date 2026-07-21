@@ -19,5 +19,12 @@
     "descricao": "Sistema distribuído simulando uma blockchain para auditoria de logs usando P2P e Proof-of-Authority.",
     "tags": ["Sistemas Distribuídos", "P2P", "Blockchain"],
     "github": "https://github.com/seu-usuario/auditoria-logs"
+  },
+  {
+    "id": 4,
+    "titulo": "Lorem ipsum Imutável",
+    "descricao": "Teste blockchain para auditoria de logs usando P2P e Proof-of-Authority.",
+    "tags": ["Sistemas Distribuídos", "P2P", "Blockchain"],
+    "github": "https://github.com/seu-usuario/auditoria-logs"
   }
 ]

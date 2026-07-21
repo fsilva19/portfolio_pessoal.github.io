@@ -15,7 +15,7 @@ const simpleItems = [
 
 function App() {
   return (
-    <div style={{ padding: '2px', fontFamily: 'sans-serif', backgroundColor: '#f9f9f9', minHeight: '100vh', color: '#333', }}>
+    <div style={{ paddingTop: '64px', fontFamily: "'Inter', sans-serif", backgroundColor: '#f9f9f9', minHeight: '100vh', color: '#333', }}>
       <HeaderNavigationBase activeUrl="/" items={simpleItems} />
 
       {/* Cabeçalho Profissional */}
@@ -78,7 +78,9 @@ function App() {
           ))}
         </div>
       </main>
+    {/* Seção de testes */}
 
+    <div><h1>Seção de testes</h1></div>
     </div>
   );
 }

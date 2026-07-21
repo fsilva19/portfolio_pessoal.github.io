@@ -55,8 +55,8 @@ export const NavButton = ({ current, label, href, icon: Icon, className, tooltip
 
                     {children && (
                         <span
-                            className={cx(
-                                "px-0.5 text-sm font-semibold transition duration-100 ease-linear group-hover/item:text-secondary_hover",
+                            className={cx( /* text-lg*/
+                                "px-0.5 font-normal transition duration-100 ease-linear group-hover/item:text-secondary_hover",
                                 current && "text-secondary_hover",
                             )}
                         >

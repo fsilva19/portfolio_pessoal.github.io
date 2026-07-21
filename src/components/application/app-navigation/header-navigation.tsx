@@ -139,20 +139,20 @@ export const HeaderNavigationBase = ({
                 </aside>
             </MobileNavigationHeader>
 
-            <header className="max-lg:hidden">
+            <header className="max-lg:hidden fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-primary/90 header-nav">
                 <section
-                    className={cx("flex h-16 w-full items-center justify-center bg-primary", (!hideBorder || showSecondaryNav) && "border-b border-secondary")}
+                    className={cx("flex h-16 w-full items-center justify-between bg-primary", (!hideBorder || showSecondaryNav) && "border-b border-secondary")}
                 >
                     <div className={cx("flex w-full max-w-container items-center pr-3 pl-4 md:px-8", centered && "gap-8")}>
                         {/* 
                             O bloco contendo a tag <a> com o logo antigo (<UntitledLogo />) 
                             foi totalmente removido deste ponto para manter o menu alinhado.
                         */}
-                        <nav>
-                            <ul className="flex items-center gap-0.5">
+                        <nav className="flex-1 flex justify-center tamanho">
+                            <ul className="flex items-center gap-5">
                                 {items.map((item) => (
                                     <li key={item.label}>
-                                        <NavButton current={isActive(item)} href={item.href}>
+                                        <NavButton className="tamanho" current={isActive(item)} href={item.href}>
                                             {item.label}
                                         </NavButton>
                                     </li>
@@ -160,7 +160,7 @@ export const HeaderNavigationBase = ({
                             </ul>
                         </nav>
 
-                        <div className={cx("flex items-center gap-3", centered ? "flex-1 justify-end" : "ml-auto")}>
+                        <div className={cx("flex items-center gap-3", centered ? "flex-1 justify-between" : "ml-auto")}>
                             {hasCustomActions ? actions : <DefaultActions activeUrl={activeUrl} />}
                         </div>
                     </div>
