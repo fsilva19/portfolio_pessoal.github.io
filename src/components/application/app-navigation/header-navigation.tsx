@@ -13,6 +13,7 @@ import { NavButton } from "./base-components/nav-button";
 import { NavItemBase } from "./base-components/nav-item";
 import { NavList } from "./base-components/nav-list";
 
+
 type NavItem = {
     /** Label text for the nav item. */
     label: string;
@@ -151,8 +152,8 @@ export const HeaderNavigationBase = ({
                         <nav className="flex-1 flex justify-center tamanho">
                             <ul className="flex items-center gap-5">
                                 {items.map((item) => (
-                                    <li key={item.label}>
-                                        <NavButton className="tamanho" current={isActive(item)} href={item.href}>
+                                    <li key={item.label} >
+                                        <NavButton className="cabecalho-item" current={isActive(item)} href={item.href}>
                                             {item.label}
                                         </NavButton>
                                     </li>
@@ -165,34 +166,6 @@ export const HeaderNavigationBase = ({
                         </div>
                     </div>
                 </section>
-
-                {showSecondaryNav && (
-                    <section className={cx("flex w-full items-center justify-center bg-primary", !hideBorder && "border-b border-secondary")}>
-                        {secondaryType === "tabs" ? (
-                            <div className="w-full max-w-container px-8 pt-3">
-                                <Tabs selectedKey={activeTabKey}>
-                                    <TabList size="sm" type="underline" items={tabItems} className="-mb-px before:hidden" />
-                                </Tabs>
-                            </div>
-                        ) : (
-                            <div className={cx("flex h-16 w-full max-w-container items-center gap-8 px-8", centered ? "justify-center" : "justify-between")}>
-                                <nav>
-                                    <ul className={cx("flex items-center gap-0.5", centered && "justify-center")}>
-                                        {activeSubNavItems.map((item) => (
-                                            <li key={item.label}>
-                                                <NavButton href={item.href} current={isActive(item)}>
-                                                    {item.label}
-                                                </NavButton>
-                                            </li>
-                                        ))}
-                                    </ul>
-                                </nav>
-
-                                {!centered && <Input shortcut aria-label="Search" placeholder="Search" icon={SearchLg} size="sm" className="max-w-70" />}
-                            </div>
-                        )}
-                    </section>
-                )}
             </header>
         </>
     );
