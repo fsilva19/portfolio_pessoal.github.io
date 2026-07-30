@@ -1,14 +1,22 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+/*@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');*/
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
 @import "tailwindcss";
 
 :root{
-  --cor_azul: rgb(65, 76, 220); /*Cor principal*/
+  --cor_azul: rgb(31,76,87); /*Cor principal*/
   --cor_vermelha: rgb(220, 65, 76); /*Cor destaque*/
   --cor_verde: rgb(37, 198, 94); /*Cor secundária*/
+  --cor_cinza: rgb(184, 184, 184);
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
-body {
+
+*, body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+  /*
   font-family: 'Inter', sans-serif;
+  font-family: var(--font-sans);
+  */
 }
 
 html {
@@ -18,6 +26,9 @@ html {
 [id] {
   scroll-margin-top: 4rem; /* Ajuste para a altura do seu menu fixo */
 }
+
+/*SEÇÃO CABEÇALHO
+---------------*/
 
 .cabecalho-item{
   font-size: 1.05rem;
@@ -41,12 +52,170 @@ html {
 }
 
 .destaque{
-  color: var(--cor_azul);
+  color: var(--cor_verde);
   font-weight: 600;
 }
 
-.destaque_nome{
-  color: var(--cor_azul);
+/*SEÇÃO PROFISSIONAL
+---------------*/
+
+.secao-profissional{
+  background-color: var(--cor_azul);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.bloco-experiencia{
+  width: 70%;
+  padding-top: 40px;
+  padding-bottom: 50px;
+}
+
+.item-trabalho{
+  background-color: white;
+  width: 100%;
+  border-radius: 12px;
+  padding: 15px 40px;
+  transition: box-shadow 0.2s ease-in-out, transform 0.2s ease-in-out; /* Transição suave */
+}
+
+.item-trabalho:hover{
+  transform: translateY(-2px);
+  /* box-shadow: deslocamento-x deslocamento-y desfoque espalhamento cor; */
+  box-shadow: 0 0 20px 2px rgba(255, 255, 255, 0.1);
+}
+
+.item-trabalho h3{
+  font-size: 1.5rem;
+  color: black;
+  font-weight: 600;
+}
+
+.item-trabalho h4{
+  font-size: 1rem;
+  color: black;
   font-weight: 500;
+}
+
+.item-trabalho-texto{
+  display: flex;
+  padding-top: 20px;
+}
+.item-trabalho-texto h3{
+  transition: color 0.2s ease-in-out;
+}
+
+.lista-funcoes{
+  margin: 0 auto;
+  list-style-type: disc;
+  line-height: 1.6;
+  color: rgb(79, 79, 79);
+}
+
+.item-trabalho-texto h3{
+  transition: color 0.2s ease-in-out;
+}
+
+.item-trabalho:hover .item-trabalho-texto h3{
+  color: var(--cor_verde) !important;
+}
+/*SEÇÃO CONTATO
+---------------*/
+.destaque_nome{
+  color: var(--cor_verde);
+  font-weight: 550;
   font-size: 1.6rem;
+}
+
+.lista-contato {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contatos{
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  width: 70%;
+}
+
+.secao-contato {
+  padding: 60px 20px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+.contato-titulo{
+  margin-top: 5%;
+  margin-left: 3%;
+  width: 65%;
+  align-items: center;
+}
+.contato-titulo h2{
+  font-size: 1rem;
+  color: white;
+  padding-bottom: 6%;
+}
+
+.contato-subtitulo{
+  font-size: 2.7rem;
+  font-weight: 700;
+  color: rgb(184, 184, 184);
+}
+
+.contato-corpo{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto;
+}
+
+.item-contato {
+  display: flex;
+  align-items: center;
+  padding: 9px 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: all 0.15s ease-in-out;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+/* Efeito Hover */
+.item-contato:hover {
+  border-color: var(--cor_azul, #4f46e5);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transform: translateX(4px) translateY(-2px); /* Desloca levemente para a direita */
+  color: rgb(255, 255, 255);
+}
+
+
+.container-icone {
+  width: 20px;
+  height: 20px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 16px;
+  flex-shrink: 0;
+}
+
+footer{
+  position: sticky;
+  top: 100vh; /* "Empurra" o rodapé para o final da viewport */
+  width: 100%;
+  text-align: center;
+  background-color: var(--cor_azul); /* A cor de fundo do seu rodapé */
+  color: var(--cor_cinza);
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  font-size: 0.8rem;
 }

@@ -1,0 +1,26 @@
+[
+  {
+    "id":1,
+    "rede-social":"Instagram",
+    "url":"https://www.instagram.com/felipegabriel.bs/",
+    "icone":"src/assets/icones/instagram.svg"
+  },
+  {
+    "id":2,
+    "rede-social":"Linkedin",
+    "url":"http://www.linkedin.com/in/felipe-gabriel-1903",
+    "icone":"src/assets/icones/linkedin.svg"
+  },
+  {
+    "id":4,
+    "rede-social":"Github",
+    "url":"https://github.com/fsilva19",
+    "icone":"src/assets/icones/github.svg"
+  },
+  {
+    "id":3,
+    "rede-social":"E-mail",
+    "url":"instagram.com/felipegabriel.bs",
+    "icone":"src/assets/icones/mail.svg"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id":1,
+    "empresa":"Rubeus Tecnologia",
+    "periodo":"2025 - Atualmente",
+    "cargo":"Analista de Projetos",
+    "funcoes":[
+      "Parametrização de plataforma CRM - Ecossistema de captação e permancência de alunos para instituições de ensino.",
+      "Parametrização dos módulos Educacional e Processo Seletivo no sistema de Gestão Acadêmica TOTVS/RM.",
+      "Configuração de fluxos de automação de processos e de comunicação com o cliente.",
+      "Homologações e validações de projetos para garantia de conformidade técnica."
+    ]
+  },
+  {
+    "id":2,
+    "empresa":"Centro Universitário - UNI-RN",
+    "periodo":"2023 - 2025",
+    "cargo":"Analista de Sistemas",
+    "funcoes":[
+      "Parametrização de plataforma CRM (Plataforma Rubeus e Plataforma CRM Educacional.",
+      "Parametrização dos módulos Educacional e Processo Seletivo no sistema de Gestão Acadêmica TOTVS/RM.",
+      "Atividades de manutenção evolutiva e corretiva ao Sistema de Gestão Acadêmica TOTVS/RM da instituição.",
+      "Geração de relatóritos a partir de consultas SQL aos bancos de dados dos sistemas.",
+      "Parametrização de ChatBot em sistemas de conversas (Sistema TakeBlip e Sistema RD Conversas)",
+      "Construção de APIs para integração de dados entre os sistemas utilizados na instituição",
+      "Configuração de fluxos de automação de processos e de comunicação com o cliente."
+    ]
+  }
+]
