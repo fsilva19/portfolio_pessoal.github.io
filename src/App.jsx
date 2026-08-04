@@ -13,8 +13,9 @@ const simpleItems = [
     { label: "Home", href: "#head" },
     { label: "Sobre mim", href: "#sobre-mim" },
     { label: "Experiência", href: "#profissional" },
-    { label: "Portfólio", href: "#projects" },
     { label: "Acadêmico", href: "#academico" },
+    { label: "Competências", href: "#competencias" },
+    { label: "Portfólio", href: "#projects" },
     { label: "Contato", href: "#contato" },
 ];
 
@@ -27,7 +28,7 @@ function App() {
     <div id='corpo-todo' style={{ paddingTop: '64px', fontFamily: "'Inter', sans-serif", backgroundColor: '#f9f9f9', minHeight: '100vh', color: '#333', display:"grid"}}>
       <HeaderNavigationBase activeUrl="/" items={simpleItems} />
 
-      {/* Cabeçalho Profissional */}
+      {/* Cabeçalho navbar */}
       <header id='head' style={{ display:'flex',marginBottom: '40px', borderBottom: '2px solid #eee', paddingBottom: '20px', height:'500px', textAlign: 'center', alignItems:'center', justifyContent: 'center', backgroundColor:cor_azul}}>
         <div style={{display:'grid'}}>
           <h1 style={{ fontSize: '5rem', fontWeight:'600', margin: '0 0 10px 0', color: '#ffffff', textAlign: 'center', alignItems:'center', justifyContent: 'center'}}>Felipe Gabriel</h1>
@@ -65,10 +66,10 @@ function App() {
           <div style={{ display: 'grid', gap: '30px', gridTemplateRows: 'repeat(auto-fit, minmax(300px, 1fr))' }}>
             {profissional.map((trabalho) => (
               <div key={trabalho.id} className='item-trabalho'>
-                <h3>{trabalho.empresa}</h3>
-                <h4>{trabalho.periodo}</h4>
+                <h3 className='h3-empresa'>{trabalho.empresa}</h3>
+                <h4 className='h4-periodo'>{trabalho.periodo}</h4>
                 <div className='item-trabalho-texto'>
-                  <h3 style={{maxWidth:'30%', fontSize:'1.2rem', color:'rgb(100, 100, 100)'}}>{trabalho.cargo}</h3>
+                  <h3 style={{maxWidth:'30%', fontSize:'1.2rem', fontWeight:'550' , color:'rgb(100, 100, 100)'}}>{trabalho.cargo}</h3>
                   <ul className='lista-funcoes' style={{maxWidth:'70%'}}>
                     {trabalho.funcoes.map((funcoes) => (
                       <li
@@ -86,6 +87,19 @@ function App() {
             )}
           </div>
         </div>
+      </section>
+
+      {/* Seção Acadêmico */}
+      <section id='academico' style={{display:'grid', width:'100%'}}>
+            <div className='bloco-academico'>
+              
+
+            </div>
+      </section>
+
+      {/* Seção Competências */}
+      <section id='academico' style={{display:'grid', width:'100%'}}>
+
       </section>
 
       {/* Seção de Projetos */}
@@ -139,13 +153,6 @@ function App() {
           ))}
         </div>
       </main>
-    {/* Seção de testes */}
-
-    <div>
-      <h1  className={'items-center justify-center font-bold'} style={{fontSize:'2rem', paddingLeft:'60px'}}>
-          Testes
-      </h1>
-    </div>
 
     {/* Seção de contato */}
 

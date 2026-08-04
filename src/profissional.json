@@ -24,6 +24,31 @@
       "Parametrização de ChatBot em sistemas de conversas (Sistema TakeBlip e Sistema RD Conversas)",
       "Construção de APIs para integração de dados entre os sistemas utilizados na instituição",
       "Configuração de fluxos de automação de processos e de comunicação com o cliente."
+      
+    ]
+  },
+  {
+    "id":3,
+    "empresa":"Centro Universitário - UNI-RN",
+    "periodo":"2022 - 2023",
+    "cargo":"Estagiário de Analista de Sistemas",
+    "funcoes":[
+      "Suporte de sistema aos usuários",
+      "Atividades de manutenção evolutiva e corretiva aos sistemas da instituição.",
+      "Organização de documentações e criação de tutoriais dos processos utilizados nos sitemas da instituição."
+    ]
+  },
+  {
+    "id":2,
+    "empresa":"Centro Universitário - UNI-RN",
+    "periodo":"2022 - 2022",
+    "cargo":"Estagiário de Suporte de TI",
+    "funcoes":[
+      "Suporte aos usuários no uso e manutenção dos equipamentos de informática nas salas de aula, nos laboratórios e nos setores adminstrativos.",
+      "Apoio ao sistema de redes e infraestrutura da instituição.",
+      "Auxílio no controle e gestão dos chamados."
+      
     ]
   }
+
 ]
