@@ -29,22 +29,22 @@ function App() {
       <HeaderNavigationBase activeUrl="/" items={simpleItems} />
 
       {/* Cabeçalho navbar */}
-      <header id='head' style={{ display:'flex',marginBottom: '40px', borderBottom: '2px solid #eee', paddingBottom: '20px', height:'500px', textAlign: 'center', alignItems:'center', justifyContent: 'center', backgroundColor:cor_azul}}>
-        <div style={{display:'grid'}}>
-          <h1 style={{ fontSize: '5rem', fontWeight:'600', margin: '0 0 10px 0', color: '#ffffff', textAlign: 'center', alignItems:'center', justifyContent: 'center'}}>Felipe Gabriel</h1>
-          <p style={{width:'700px', fontWeight:'550' ,fontSize: '1.6rem', margin: 0, color: '#c9c8c8' , textAlign: 'center'}}>
+      <header id='head' className="flex flex-wrap items-center justify-center min-h-125 px-5 py-10 mb-10 border-b-2 border-[#eee] text-center gap-6" style={{backgroundColor:cor_azul}}>
+        <div className="grid max-w-175 w-full">
+          <h1 className='text-4xl md:text6xl font-semibold text-white mb-2.5'>Felipe Gabriel</h1>
+          <p className='text-lg md:text-2xl font-medium text-[#c9c8c8] m-0'>
             Engenheiro de Computação | Desenvolvimento Web & Análise de Dados
           </p>
         </div>
-        <div style={{width:'24rem', paddingLeft:'20px'}}>
-          <img src={minhaImagem} alt="" />
+        <div className="w-64 md:w-96 flex justify-center">
+          <img src={minhaImagem} alt="" className='w-full h-auto rounded-full'/>
         </div>
       </header>
 
 
 
       {/* Seção Sobre mim */}
-      <div id={'sobre-mim'} style={{display:'flex', width:'70%', maxwidth:'800px', alignItems:'center', justifyContent:'space-between', margin:'0 auto', paddingBottom:'30px'}}>
+      <div id={'sobre-mim'} style={{display:'flex', flexWrap:'wrap', width:'70%', maxwidth:'800px', alignItems:'center', justifyContent:'space-between', margin:'0 auto', paddingBottom:'30px'}}>
         <h1  className={'items-center justify-center font-bold'} style={{fontSize:'2rem', paddingLeft:'60px'}}>
           Sobre mim
         </h1>
