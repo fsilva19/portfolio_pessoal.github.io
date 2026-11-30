@@ -7,7 +7,10 @@ import contatos from './contatos.json';
 import profissional from './profissional.json';
 import academico from './academico.json';
 
-/* PARA RODAR NO TERMINAL: npm run dev */
+/* PARA RODAR NO TERMINAL: npm run dev 
+para subir atualização no build: npm run build 
+dps sobre no github
+*/
 
 const simpleItems = [
   { label: "Home", href: "#head" },
