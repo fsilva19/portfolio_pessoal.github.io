@@ -9,6 +9,9 @@ export default defineConfig({
     tailwindcss(),
   ],
   base: '/portfolio_pessoal.github.io/',
+  build:{
+    outDir: 'docs',
+  },
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),
