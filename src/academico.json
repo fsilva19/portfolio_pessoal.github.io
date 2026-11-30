@@ -5,5 +5,19 @@
     "curso":"Engenharia de Computação",
     "periodo":"2024 - Cursando",
     "icone":"src/assets/icones/ufrn.svg"
+  },
+  {
+    "id":2,
+    "instituicao":"Universidade Federal do RN",
+    "curso":"Ciências e Tecnologia",
+    "periodo":"2020 - 2023",
+    "icone":"src/assets/icones/ufrn.svg"
+  },
+  {
+    "id":3,
+    "instituicao":"Instituto Federal do RN",
+    "curso":"Técnico em Edificações",
+    "periodo":"2016 - 2019",
+    "icone":"src/assets/icones/ufrn.svg"
   }
 ]

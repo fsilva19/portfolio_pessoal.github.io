@@ -63,7 +63,7 @@ function App() {
       <section id='profissional' className='secao-profissional'>
         <div className='bloco-experiencia'>
           <h2 className={'items-center justify-center font-bold text-center'} style={{ color:'white', marginBottom: '20px', fontSize:'2rem' }}>Experiência Profissional</h2>
-          <div style={{ display: 'grid', gap: '30px', gridTemplateRows: 'repeat(auto-fit, minmax(300px, 1fr))' }}>
+          <div style={{ display: 'grid', gap: '30px', gridAutoteRows: 'repeat(auto-fit, minmax(300px, 1fr))' }}>
             {profissional.map((trabalho) => (
               <div key={trabalho.id} className='item-trabalho'>
                 <h3 className='h3-empresa'>{trabalho.empresa}</h3>
@@ -90,9 +90,18 @@ function App() {
       </section>
 
       {/* Seção Acadêmico */}
-      <section id='academico' style={{display:'grid', width:'100%'}}>
+      <section id='academico' className='secao-academico'>
             <div className='bloco-academico'>
-              
+              <h2 className={'items-center justify-center font-bold text-center'} style={{ color:'white', marginBottom: '20px', fontSize:'2rem' }}>Histórico Acadêmico</h2>
+              <div style={{display: 'grid', gap: '30px', gridAutoRows: 'repeat(auto-fit, minmax(300px, 1fr))'}}>
+                {academico.map((curso) => 
+                <div key={curso.id} className='item-curso'>
+                  <h3 className='h3-instituicao'>{curso.instituicao}</h3>
+                  <h4 className='h4-curso-periodo'>{curso.periodo}</h4>
+                  <h3 className='h3-nome-curso' style={{maxWidth:'30%', fontSize:'1.2rem', fontWeight:'550'}}>{curso.curso}</h3>
+                </div>
+                )}
+              </div>
 
             </div>
       </section>
@@ -103,7 +112,7 @@ function App() {
       </section>
 
       {/* Seção de Projetos */}
-      <main id='projects' style={{backgroundColor:'grey', display:'grid', width:'70%', maxwidth:'800px', alignItems:'center', justifyContent:'center', margin:'0 auto', marginTop:'100px'}}>
+      <main id='projects' style={{ display:'grid', width:'70%', maxwidth:'800px', alignItems:'center', justifyContent:'center', margin:'0 auto', marginTop:'50px'}}>
         <h2 className={'items-center justify-center font-bold text-center'} style={{ marginBottom: '20px', fontSize:'2rem' }}>Projetos em Destaque</h2>
         
         <div style={{ display: 'grid', gap: '30px', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))' }}>
