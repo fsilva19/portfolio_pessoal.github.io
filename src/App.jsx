@@ -61,9 +61,9 @@ function App() {
       {/* Seção Sobre mim */}
       <section
         id="sobre-mim"
-        className="flex flex-col md:flex-row w-full max-w-4xl items-center md:items-start justify-between mx-auto px-6 py-8 gap-6"
+        className="flex flex-col md:flex-row w-full max-w-4xl items-center md:items-center justify-between mx-auto px-6 py-8 gap-6"
       >
-        <h2 className="text-2xl md:text-3xl font-bold text-center md:text-left md:w-1/3 md:pt-5">
+        <h2 className="text-2xl md:text-3xl font-bold text-center md:text-left md:w-1/3">
           Sobre mim
         </h2>
 
@@ -116,7 +116,7 @@ function App() {
       {/* Seção Acadêmico */}
       <section id="academico" className="secao-academico w-full py-12 px-4 md:px-8">
         <div className="bloco-academico max-w-4xl mx-auto">
-          <h2 className="font-bold text-center text-white mb-8 text-2xl md:text-3xl">
+          <h2 className="font-bold text-center text-black mb-8 text-2xl md:text-3xl">
             Histórico Acadêmico
           </h2>
 
@@ -209,10 +209,10 @@ function App() {
         style={{ backgroundColor: cor_azul }}
         className="flex flex-col justify-center items-center min-h-100 w-full px-6 py-12 text-white mt-auto"
       >
-        <div className="contatos max-w-4xl w-full text-center">
-          <div className="contato-titulo mb-8">
-            <h2 className="text-2xl md:text-3xl font-bold mb-2">Meus Contatos</h2>
-            <p className="contato-subtitulo text-gray-200 text-sm md:text-base">
+        <div className="contatos">
+          <div className="contato-titulo">
+            <h2 className="text-2xl md:text-3xl lg:text-3xl font-bold mb-2">Meus Contatos</h2>
+            <p className="text-gray-200 text-base md:text-xl lg:text-2xl leading-relaxed">
               Sinta-se à vontade para me mandar uma mensagem ou acompanhar meu trabalho!
             </p>
           </div>

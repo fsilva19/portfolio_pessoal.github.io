@@ -223,39 +223,32 @@ html {
 
 .contatos{
   display: flex;
-  justify-content: space-between;
+  flex-wrap: column;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
   margin: 0 auto;
-  width: 70%;
+  width: 100%;
+  max-width: 1100px;
 }
 
-.secao-contato {
-  padding: 60px 20px;
-  max-width: 700px;
-  margin: 0 auto;
-}
+
 .contato-titulo{
-  margin-top: 5%;
-  margin-left: 3%;
-  width: 65%;
-  align-items: center;
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+  margin: 0 auto;
 }
 .contato-titulo h2{
-  font-size: 1rem;
   color: white;
-  padding-bottom: 6%;
+  padding-bottom: 12px;
 }
 
-.contato-subtitulo{
-  font-size: 2.7rem;
-  font-weight: 700;
-  color: rgb(184, 184, 184);
-}
 
 .contato-corpo{
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  margin: 0 auto;
+  width: 100%;
 }
 
 .item-contato {
@@ -267,6 +260,27 @@ html {
   text-decoration: none;
   transition: all 0.15s ease-in-out;
   color: rgba(255, 255, 255, 0.76);
+}
+
+/* Desktop (telas maiores que 768px): texto à esquerda e botões à direita */
+@media (min-width: 768px) {
+  .contatos {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px;
+  }
+
+  .contato-titulo {
+    width: 55%;
+    text-align: left;
+    margin: 0;
+  }
+
+  .contato-corpo {
+    width: auto;
+    margin: 0;
+  }
 }
 
 /* Efeito Hover */
