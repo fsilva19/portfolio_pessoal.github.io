@@ -1,30 +1,44 @@
 [
   {
     "id": 1,
-    "titulo": "Análise de Redes de Ingredientes",
-    "descricao": "Grafo interativo mapeando a relação de ingredientes em receitas brasileiras usando NetworkX e Python.",
-    "tags": ["Python", "NetworkX", "Data Science"],
-    "github": "https://github.com/seu-usuario/projeto-redes"
+    "titulo": "Auditoria de Riscos Previdenciários com PLN e Grafos",
+    "descricao": "Análise de documentos de processos do Ministério Público de Contas (MPC-SP) envolvendo investimentos de Institutos de Previdência Municipal. Utiliza Reconhecimento de Entidades Nomeadas (NER) e Redes Complexas para mapear conexões estruturais entre os atores citados.",
+    "tags": ["Python", "PLN", "NER", "Grafos", "Análise de Dados"],
+    "github": "https://github.com/fsilva19/P1_AED2_26-1"
   },
   {
     "id": 2,
-    "titulo": "Extrator de Entidades Jurídicas",
-    "descricao": "Processador de PDFs de processos judiciais para identificação de organizações e pessoas usando spaCy.",
-    "tags": ["Python", "NLP", "spaCy"],
-    "github": "https://github.com/seu-usuario/projeto-nlp"
+    "titulo": "Análise de Redes Temporais de Co-Autoria (PPgEEC/UFRN)",
+    "descricao": "Modelagem e análise da evolução temporal da rede de colaboração científica dos trabalhos do Programa de Pós-graduação em Engenharia Elétrica e de Computação da UFRN, aplicando métricas de teoria dos grafos.",
+    "tags": ["Python", "NetworkX", "Grafos", "Data Science"],
+    "github": "https://github.com/fsilva19/rede-coautoria"
   },
   {
     "id": 3,
-    "titulo": "Trilha de Auditoria Imutável",
-    "descricao": "Sistema distribuído simulando uma blockchain para auditoria de logs usando P2P e Proof-of-Authority.",
-    "tags": ["Sistemas Distribuídos", "P2P", "Blockchain"],
-    "github": "https://github.com/seu-usuario/auditoria-logs"
+    "titulo": "Exploração e Otimização de Rotas com Algoritmo A*",
+    "descricao": "Implementação e análise de desempenho do algoritmo de busca heurística A* aplicado a malhas viárias reais, integrando clusterização e monitoramento de consumo energético/pegada de carbono do processamento.",
+    "tags": ["Python", "OSMnx", "Scikit-Learn", "NetworkX", "Algoritmos"],
+    "github": "https://github.com/fsilva19/explorando_astar"
   },
   {
     "id": 4,
-    "titulo": "Lorem ipsum Imutável",
-    "descricao": "Teste blockchain para auditoria de logs usando P2P e Proof-of-Authority.",
-    "tags": ["Sistemas Distribuídos", "P2P", "Blockchain"],
-    "github": "https://github.com/seu-usuario/auditoria-logs"
+    "titulo": "Sistema Supervisório Distribuído via TCP/IP",
+    "descricao": "Simulação de um sistema industrial de aquisição e supervisão de dados composto por três módulos independentes que se comunicam em rede local via protocolo TCP/IP, desenvolvido com foco em Programação Orientada a Objetos.",
+    "tags": ["C++", "Qt", "TCP/IP", "Redes", "POO"],
+    "github": "https://github.com/fsilva19/qtSupervisory"
+  },
+  {
+    "id": 5,
+    "titulo": "Sistema de Formulário e Persistência de Dados",
+    "descricao": "Aplicação web desenvolvida com Python e Django utilizando Crispy Forms, Bootstrap 4 e banco de dados SQLite para cadastro, validação com máscaras e gerenciamento de registros pelo painel administrativo.",
+    "tags": ["Python", "Django", "SQLite", "Bootstrap", "HTML/CSS"],
+    "github": "https://github.com/fsilva19/FormularioDjango"
+  },
+  {
+    "id": 6,
+    "titulo": "Gerenciador de Tarefas Web (To-Do App)",
+    "descricao": "Aplicação web para organização e gerenciamento de tarefas diárias (CRUD), estruturada com backend em Python e interface responsiva desenvolvida com HTML, CSS e JavaScript.",
+    "tags": ["Python", "HTML", "CSS", "JavaScript"],
+    "github": "https://github.com/fsilva19/Projeto_To-do"
   }
 ]

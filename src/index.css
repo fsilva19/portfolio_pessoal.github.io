@@ -5,7 +5,7 @@
 :root{
   --cor_azul: rgb(31,76,87); /*Cor principal*/
   --cor_vermelha: rgb(220, 65, 76); /*Cor destaque*/
-  --cor_verde: rgb(37, 198, 94); /*Cor secundária*/
+  --cor_verde: rgb(36, 170, 83); /*Cor secundária*/
   --cor_cinza: rgb(184, 184, 184);
   --cor_amarela: rgb(161, 98, 7);
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -113,7 +113,7 @@ html {
 
 .item-trabalho-texto{
   display: flex;
-  padding-top: 20px;
+  padding-top: 8px;
 }
 
 .item-trabalho-texto h3{
@@ -160,6 +160,10 @@ html {
   border-radius: 12px;
   padding: 15px 40px;
   transition: box-shadow 0.2s ease-in-out, transform 0.2s ease-in-out; /* Transição suave */
+}
+
+.icone-curso{
+  max-width: 40px;
 }
 
 .item-curso:hover{
@@ -282,6 +286,15 @@ html {
     margin: 0;
   }
 }
+/* Bloco Projetos */
+.bloco-projetos{
+  background-color: #eeeeee;
+}
+
+.bloco-competencias{
+  background-color: var(--cor_azul);
+}
+
 
 /* Efeito Hover */
 .item-contato:hover {

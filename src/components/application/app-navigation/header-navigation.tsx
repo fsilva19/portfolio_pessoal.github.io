@@ -113,30 +113,7 @@ export const HeaderNavigationBase = ({
 
                     <NavList items={items} />
 
-                    <div className="mt-auto flex flex-col gap-3 p-4">
-                        <div className="flex flex-col">
-                            <NavItemBase type="link" href="#" icon={LifeBuoy01}>
-                                Support
-                            </NavItemBase>
-                            <NavItemBase
-                                type="link"
-                                href="#"
-                                icon={Settings01}
-                                badge={
-                                    <BadgeWithDot color="success" type="modern" size="sm">
-                                        Online
-                                    </BadgeWithDot>
-                                }
-                            >
-                                Settings
-                            </NavItemBase>
-                            <NavItemBase type="link" href="https://www.untitledui.com/" icon={Settings01}>
-                                Open in browser
-                            </NavItemBase>
-                        </div>
-
-                        <NavAccountCard />
-                    </div>
+                    
                 </aside>
             </MobileNavigationHeader>
 

@@ -45,7 +45,7 @@ function App() {
             Felipe Gabriel
           </h1>
           <p className="text-lg md:text-2xl font-medium text-[#c9c8c8] m-0">
-            Engenheiro de Computação | Desenvolvimento Web & Análise de Dados
+            Profissional de Computação | Desenvolvimento Web & Análise de Dados
           </p>
         </div>
 
@@ -80,7 +80,7 @@ function App() {
       {/* Seção Experiência Profissional */}
       <section id="profissional" className="secao-profissional w-full py-12 px-4 md:px-8">
         <div className="bloco-experiencia max-w-4xl mx-auto">
-          <h2 className="font-bold text-center text-white mb-8 text-2xl md:text-3xl">
+          <h2 className="font-bold text-center text-white mb-8 text-4xl md:text-4xl">
             Experiência Profissional
           </h2>
 
@@ -88,7 +88,7 @@ function App() {
             {profissional.map((trabalho) => (
               <div
                 key={trabalho.id}
-                className="item-trabalho bg-white p-6 rounded-xl shadow-sm"
+                className="item-trabalho bg-white p-4 rounded-xl shadow-sm"
               >
                 <h3 className="h3-empresa text-xl font-bold text-gray-900">
                   {trabalho.empresa}
@@ -96,7 +96,6 @@ function App() {
                 <h4 className="h4-periodo text-sm font-medium text-gray-500 mb-4">
                   {trabalho.periodo}
                 </h4>
-
                 <div className="item-trabalho-texto flex flex-col md:flex-row gap-3 md:gap-6">
                   <h3 className="w-full md:w-1/3 text-lg font-semibold text-[#646464]">
                     {trabalho.cargo}
@@ -116,7 +115,7 @@ function App() {
       {/* Seção Acadêmico */}
       <section id="academico" className="secao-academico w-full py-12 px-4 md:px-8">
         <div className="bloco-academico max-w-4xl mx-auto">
-          <h2 className="font-bold text-center text-black mb-8 text-2xl md:text-3xl">
+          <h2 className="font-bold text-center text-black mb-8 text-4xl md:text-4xl">
             Histórico Acadêmico
           </h2>
 
@@ -127,9 +126,13 @@ function App() {
                 className="item-curso bg-white p-6 rounded-xl shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-2"
               >
                 <div>
-                  <h3 className="h3-instituicao text-lg md:text-xl font-bold text-gray-900">
-                    {curso.instituicao}
-                  </h3>
+                  <div className="flex-col sm:flex-row items-start sm:items-center gap-3 pb-5 ">
+                    <img src={curso.icone} alt="" className="bg-white p-2 rounded-lg w-15 h-12 flex items-center justify-center shrink-0" />
+                    <h3 className="h3-instituicao pt-4.5 text-lg md:text-xl font-bold text-gray-900">
+                      {curso.instituicao}
+                    </h3>
+                  </div>
+
                   <h4 className="h4-curso-periodo text-sm text-gray-500">
                     {curso.periodo}
                   </h4>
@@ -144,64 +147,71 @@ function App() {
       </section>
 
       {/* Seção Competências */}
-      <section id="competencias" className="w-full max-w-4xl mx-auto px-6 py-8">
+      <section id="competencias" className="bloco-competencias">
         {/* Adicione os itens de competências aqui */}
+        <div className="w-full max-w-4xl mx-auto px-6 py-8">
+          <h2 className="font-bold text-center mb-8 text-4xl md:text-4xl">
+            Competencias em Destaque
+          </h2>
+        </div>
       </section>
 
       {/* Seção de Projetos */}
-      <main
-        id="projects"
-        className="w-full max-w-4xl mx-auto px-6 mt-8 mb-16"
-      >
-        <h2 className="font-bold text-center mb-8 text-2xl md:text-3xl">
-          Projetos em Destaque
-        </h2>
+      <section className='bloco-projetos'>
+        <main
+          id="projects"
+          className="w-full max-w-4xl mx-auto px-6 mt-8 mb-16"
+        >
+          <h2 className="font-bold text-center mb-8 text-4xl md:text-4xl">
+            Projetos em Destaque
+          </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {projetos.map((projeto) => (
-            <div
-              key={projeto.id}
-              className="bg-white border border-[#e1e4e6] p-6 rounded-xl shadow-xs flex flex-col justify-between"
-            >
-              <div>
-                <h3
-                  style={{ color: cor_azul }}
-                  className="text-xl font-bold mb-3"
-                >
-                  {projeto.titulo}
-                </h3>
-                <p className="text-[#555] leading-relaxed text-sm md:text-base">
-                  {projeto.descricao}
-                </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {projetos.map((projeto) => (
+              <div
+                key={projeto.id}
+                className="bg-white border border-[#e1e4e6] p-6 rounded-xl shadow-xs flex flex-col justify-between"
+              >
+                <div>
+                  <h3
+                    style={{ color: cor_azul }}
+                    className="text-xl font-bold mb-3"
+                  >
+                    {projeto.titulo}
+                  </h3>
+                  <p className="text-[#555] leading-relaxed text-sm md:text-base">
+                    {projeto.descricao}
+                  </p>
 
-                {/* Tags das Tecnologias */}
-                <div className="flex flex-wrap gap-2 mt-4">
-                  {projeto.tags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="bg-[#f0f0f0] px-2.5 py-1 rounded-md text-xs font-medium text-gray-700"
-                    >
-                      {tag}
-                    </span>
-                  ))}
+                  {/* Tags das Tecnologias */}
+                  <div className="flex flex-wrap gap-2 mt-4">
+                    {projeto.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="bg-[#f0f0f0] px-2.5 py-1 rounded-md text-xs font-medium text-gray-700"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="mt-6">
+                  <a
+                    href={projeto.github}
+                    target="_blank"
+                    rel="noreferrer"
+                    style={{ color: cor_verde }}
+                    className="no-underline font-bold text-sm hover:underline"
+                  >
+                    Ver Código no GitHub →
+                  </a>
                 </div>
               </div>
-
-              <div className="mt-6">
-                <a
-                  href={projeto.github}
-                  target="_blank"
-                  rel="noreferrer"
-                  style={{ color: cor_verde }}
-                  className="no-underline font-bold text-sm hover:underline"
-                >
-                  Ver Código no GitHub →
-                </a>
-              </div>
-            </div>
-          ))}
-        </div>
-      </main>
+            ))}
+          </div>
+        </main>
+      </section>
 
       {/* Seção de Contato */}
       <div
